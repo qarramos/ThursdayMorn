@@ -22,6 +22,13 @@ Rows with unusable quantities or prices, or no region, are omitted from the
 sales totals. Rows with an invalid date can still contribute to totals but are
 not included in the daily trend chart.
 
+## Configuration
+
+Edit `config.py` to change the input CSV, cleaned CSV, chart output directory and
+filenames, CSV encoding and delimiter, column names, accepted date formats,
+number words, currency formatting, or chart titles, dimensions, and styles.
+File paths are resolved relative to the folder containing `config.py`.
+
 ## Run it
 
 From this folder, run:
@@ -30,6 +37,6 @@ From this folder, run:
 python analyze_sales.py
 ```
 
-The script uses only the Python standard library. It reads `messy_sales.csv`
-from this folder and overwrites `messy_sales_cleaned.csv` and the generated
-SVG charts each time it runs.
+The script uses only the Python standard library. It reads the configured input
+CSV and overwrites the configured cleaned CSV and generated SVG charts each
+time it runs.
